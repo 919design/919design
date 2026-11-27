@@ -11,9 +11,9 @@ I have experience managing the entire software development lifecycle, from archi
 
 ## Professional Highlights
 
-- **Founder of [NINEONENINE DESIGN](https://nineonenine.design/)** — An independent commercial software business developing and distributing products for the CitizenFX ecosystem.
+- **Founder of [919DESIGN](https://nineonenine.design/)** — An independent commercial software business developing and distributing products for the CitizenFX ecosystem.
 - **Creator of 919ADMIN** — A commercial administration and server management platform originally released in January 2022, actively developed and maintained over multiple years.
-- **StreetKings Framework** — Contributed to the engineering and development of the StreetKings framework alongside Envi Scripts as part of a collaboration with Rockstar Games.
+- **[STREETKINGS Framework](https://github.com/streetkings-fivem/txAdminRecipe)** — Contributed to the engineering and development of the StreetKings framework alongside Envi Scripts as part of a collaboration with Rockstar Games.
 - **Commercial Software Ownership** — Experience independently managing product architecture, development, distribution, customer support, and ongoing maintenance.
 - **Production Systems Engineering** — Experience developing software that operates in concurrent, networked, multi-user environments.
 
@@ -21,23 +21,23 @@ I have experience managing the entire software development lifecycle, from archi
 
 ### Languages & Frameworks
 
-![C#](https://img.shields.io/badge/C%23-0D1117?style=for-the-badge&logo=sharp&logoColor=512BD4)
-![.NET](https://img.shields.io/badge/.NET-0D1117?style=for-the-badge&logo=dotnet&logoColor=512BD4)
-![Java](https://img.shields.io/badge/Java-0D1117?style=for-the-badge&logo=openjdk&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript)
-![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript)
-![Lua](https://img.shields.io/badge/Lua-0D1117?style=for-the-badge&logo=lua&logoColor=5496ff)
-![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python)
-![Node.js](https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=nodedotjs)
-![Svelte](https://img.shields.io/badge/Svelte-0D1117?style=for-the-badge&logo=svelte)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Svelte](https://img.shields.io/badge/Svelte-FF3E00?style=for-the-badge&logo=svelte&logoColor=white)
 
 ### Databases & Infrastructure
 
-![MySQL](https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-0D1117?style=for-the-badge&logo=mariadb&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&logo=linux)
-![Windows](https://img.shields.io/badge/Windows-0D1117?style=for-the-badge&logo=windows)
-![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ### Engineering Competencies
 
@@ -56,7 +56,7 @@ I have experience managing the entire software development lifecycle, from archi
 
 | Project | Description |
 |---|---|
-| [NINEONENINE DESIGN](https://nineonenine.design/) | Independent commercial software development and distribution business. |
+| [919DESIGN](https://nineonenine.design/) | Independent commercial software development and distribution business. |
 | 919ADMIN | Extensible administration and management software for multiplayer server environments. |
 | StreetKings | Collaborative multiplayer framework developed alongside Envi Scripts. |
 | [WarServers](https://warservers.gg/) | Game server hosting platform under development, encompassing infrastructure orchestration, customer management, and administrative tooling. |
