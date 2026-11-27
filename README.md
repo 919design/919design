@@ -58,7 +58,7 @@ I have experience managing the entire software development lifecycle, from archi
 |---|---|
 | [919DESIGN](https://nineonenine.design/) | Independent commercial software development and distribution business. |
 | 919ADMIN | Extensible administration and management software for multiplayer server environments. |
-| StreetKings | Collaborative multiplayer framework developed alongside Envi Scripts. |
+| [STREETKINGS](https://github.com/streetkings-fivem/txAdminRecipe) | Collaborative multiplayer framework developed alongside Envi Scripts. |
 | [WarServers](https://warservers.gg/) | Game server hosting platform under development, encompassing infrastructure orchestration, customer management, and administrative tooling. |
 
 ## Professional Interests
